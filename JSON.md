@@ -366,6 +366,6 @@ JSONArray reduce()
 ```java
  JSONArray mapReduce(String field, Function<JSONArray, JSONArray> reduceFunc)
 ```
-*优化美观？*
+*优化合并*
 
 ------------
